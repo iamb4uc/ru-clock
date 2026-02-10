@@ -1,0 +1,14 @@
+target/
+**/*.rs.bk
+*.log
+Cargo.lock
+*.tmp
+*.swp
+*.swo
+
+# Ignore local configs and cache
+/.config/
+/ru-clock.conf
+*.conf
+*.toml
+/.cache/
