@@ -1,5 +1,7 @@
 # ru-clock
 
+![money_shot_69](./images/display.png)
+
 Little terminal clock with weather, colors, and a few knobs to turn. Think “peaclock but tweak-happy”.
 
 ## Quick start
