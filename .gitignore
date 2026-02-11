@@ -10,5 +10,4 @@ Cargo.lock
 /.config/
 /ru-clock.conf
 *.conf
-*.toml
 /.cache/
