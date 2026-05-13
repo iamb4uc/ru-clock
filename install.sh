@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-project_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+project_root="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 bin_dir="${HOME}/.local/bin"
 config_dir="${XDG_CONFIG_HOME:-${HOME}/.config}/ru-clock"
 config_file="${config_dir}/ru-clock.conf"
